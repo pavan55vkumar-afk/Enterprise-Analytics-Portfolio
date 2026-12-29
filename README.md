@@ -1,39 +1,36 @@
-# Support ticket monitor
+# Why are support tickets late?
 
-A small app that shows a support team which tickets are about to miss their deadline, while there is still time to do something about it.
+I used to work in customer support, so I wanted to know what really makes tickets late. I looked at 24,918 real IT support tickets to find out.
 
-**[Open the app](https://enterprise-analytics-portfolio-nsbdpzsq8qyra3tqxs7swa.streamlit.app/)** (it sleeps when nobody uses it, so it may need a minute to wake up)
+**[See the results](https://enterprise-analytics-portfolio-nsbdpzsq8qyra3tqxs7swa.streamlit.app/)** (the page may take a minute to wake up)
 
-![The ticket queue, with tickets that can still be saved at the top](docs/queue.png)
+![Tickets never passed on are late 22% of the time. Tickets passed on five or more times are late 86% of the time.](docs/chart.png)
 
-## The problem
+## What I found
 
-I've worked in customer support. Most reports tell you how many tickets were late last week, which is too late to help anyone. They also give one overall score, so you can't see which type of ticket is causing the trouble.
+- **Passing tickets around goes with lateness.** 22% of tickets that stayed with one person were late. For tickets passed on five or more times, it was 86%.
+- **It isn't only because those tickets are harder.** Among similar tickets, 35% were late if kept and 54% if passed on.
+- **Almost half of it starts with one team,** usually within an hour of the ticket arriving.
 
-## What it does
+## What I did
 
-- Lists open tickets that have used 75% of their target time. Ones that can still be saved come first.
-- Writes a reply to the customer. AI can draft it if you add a Gemini key, but a person always checks it and nothing is sent from the app.
-- Shows which type of ticket runs late most often.
+1. Turned a log of 141,712 updates into one row per ticket.
+2. Compared late tickets by how often they were passed on, then checked it again using only similar tickets.
+3. Tested an obvious fix: send each type of ticket straight to its usual team. It got only 129 of 864 right, so I dropped it.
 
-## What I changed after the first version
+## What I'd suggest
 
-- **Removed the email sending.** It asked for a Gmail password on a public page, which is a bad idea.
-- **Fixed the data.** The app and the analysis used two different sets of tickets, so their numbers didn't match. Now there is one.
-- **Tested the 75% warning** instead of assuming it was right.
+Ask better questions when a ticket is logged, give each ticket one owner, and trial it with one team for four weeks. If a quarter fewer tickets were passed on, there could be about 540 fewer late ones (6%). That's a rough upper estimate, because this data can't prove that passing tickets on is what makes them late.
 
-## What it showed
+## How it's built
 
-- Delivery issues were 18% of tickets but 46% of the late ones, so that is where to start.
-- Warning at 50% flags more than half of all tickets, which people would soon ignore. At 90%, most flagged tickets really do end up late, but there is little time left. 75% is a fair middle.
-
-The tickets are made up by [`generate_tickets.py`](generate_tickets.py), and I built the delivery problem into them. So this shows how the tool works, not results from a real company.
-
-## Run it
+The analysis is five short [SQL files](sql), run with DuckDB. Python and Streamlit show the results.
 
 ```
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Built with Python, pandas and Streamlit.
+## Data
+
+Amaral, Fantinato and Peres (2018), [Incident management process enriched event log](https://doi.org/10.24432/C57S4H), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It covers one company, mostly March to May 2016. I kept the columns I needed and turned the updates into one row per ticket.

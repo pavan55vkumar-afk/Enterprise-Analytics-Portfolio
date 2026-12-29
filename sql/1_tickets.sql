@@ -1,0 +1,32 @@
+-- The raw log has one row for every update to a ticket. This turns it into one row per ticket.
+WITH log AS (
+    SELECT *, row_number() OVER () AS line
+    FROM read_csv(getvariable('raw_file'), all_varchar = true, nullstr = '?')
+),
+updates AS (
+    SELECT
+        number AS ticket_id,
+        strptime(opened_at, '%d/%m/%Y %H:%M') AS opened_at,
+        strptime(sys_updated_at, '%d/%m/%Y %H:%M') AS updated_at,
+        category, subcategory, u_symptom AS symptom, priority, assignment_group AS team,
+        reassignment_count::INT AS handoffs,
+        made_sla = 'false' AS late,
+        row_number() OVER (PARTITION BY number ORDER BY sys_mod_count::INT, line) AS step
+    FROM log
+)
+SELECT
+    ticket_id,
+    any_value(opened_at) AS opened_at,
+    -- type and symptom as first logged, because that is all the front line knows
+    coalesce(arg_min(category, step), 'Unknown') AS category,
+    coalesce(arg_min(subcategory, step), 'Unknown') AS subcategory,
+    coalesce(arg_min(symptom, step), 'Unknown') AS symptom,
+    arg_max(priority, step) AS priority,
+    arg_min(team, step) AS first_team,
+    arg_max(team, step) AS final_team,
+    arg_max(handoffs, step) AS handoffs,
+    arg_max(late, step) AS late,
+    round(date_diff('minute', any_value(opened_at), min(updated_at) FILTER (handoffs > 0)) / 60.0, 1) AS hours_to_first_handoff
+FROM updates
+GROUP BY ticket_id
+ORDER BY ticket_id
