@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1272 580" width="1272" height="580" font-family="Helvetica, Arial, sans-serif" role="img"><title>Process map of the proposed support ticket process</title><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1F2A37"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#C8501E"/></marker>
+</defs><rect width="1272" height="580" fill="#fff"/><text x="14" y="39.0" font-size="20" font-weight="bold" fill="#1F2A37" text-anchor="start">How it would work</text>
+<rect x="14" y="60" width="1244" height="130" fill="#F7F5F1" stroke="#B9BEC6"/>
+<text x="52" y="129.6" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">User</text>
+<rect x="14" y="190" width="1244" height="200" fill="#fff" stroke="#B9BEC6"/>
+<text x="52" y="286.8" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">Specialist</text><text x="52" y="302.4" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">team</text>
+<rect x="14" y="390" width="1244" height="150" fill="#F7F5F1" stroke="#B9BEC6"/>
+<text x="52" y="461.8" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">First</text><text x="52" y="477.4" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">team</text>
+<rect x="109.0" y="91.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="179" y="124.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Reports a</text><text x="179" y="140.3" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">problem</text>
+<polyline points="179,165 179,428" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="109.0" y="428.0" width="140" height="74" rx="6" fill="#FCEDE6" stroke="#C8501E" stroke-width="1.6"/>
+<text x="179" y="453.9" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Logs the ticket</text><text x="179" y="469.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">with the required</text><text x="179" y="485.1" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">answers</text>
+<rect x="227.0" y="417.0" width="28" height="20" rx="10" fill="#C8501E"/><text x="241" y="431.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">R1</text>
+<polyline points="249,465 275,465" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="275.0" y="428.0" width="140" height="74" rx="6" fill="#FCEDE6" stroke="#C8501E" stroke-width="1.6"/>
+<text x="345" y="453.9" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Names one owner,</text><text x="345" y="469.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">who keeps it to</text><text x="345" y="485.1" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">the end</text>
+<rect x="393.0" y="417.0" width="28" height="20" rx="10" fill="#C8501E"/><text x="407" y="431.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">R2</text>
+<polyline points="415,465 437,465" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M511.0 415L585.0 465L511.0 515L437.0 465Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="511" y="461.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Can we</text><text x="511" y="476.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">fix it?</text>
+<rect x="441.0" y="263.0" width="140" height="74" rx="6" fill="#FCEDE6" stroke="#C8501E" stroke-width="1.6"/>
+<text x="511" y="288.9" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Gets the ticket,</text><text x="511" y="304.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">with the reason it</text><text x="511" y="320.1" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">was passed on</text>
+<rect x="559.0" y="252.0" width="28" height="20" rx="10" fill="#C8501E"/><text x="573" y="266.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">R3</text>
+<path d="M677.0 250L751.0 300L677.0 350L603.0 300Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="677" y="296.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Right</text><text x="677" y="311.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">team?</text>
+<path d="M843.0 250L917.0 300L843.0 350L769.0 300Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="843" y="296.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Enough</text><text x="843" y="311.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">details?</text>
+<rect x="773.0" y="91.0" width="140" height="74" rx="6" fill="#FCEDE6" stroke="#C8501E" stroke-width="1.6"/>
+<text x="843" y="117.0" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Gets one full request,</text><text x="843" y="132.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">a reminder, then</text><text x="843" y="148.2" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">a call</text>
+<rect x="891.0" y="80.0" width="28" height="20" rx="10" fill="#C8501E"/><text x="905" y="94.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">R4</text>
+<rect x="939.0" y="263.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="1009" y="296.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Fixes the</text><text x="1009" y="312.4" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">problem</text>
+<rect x="1105.0" y="428.0" width="140" height="74" rx="6" fill="#FCEDE6" stroke="#C8501E" stroke-width="1.6"/>
+<text x="1175" y="453.9" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Owner checks with</text><text x="1175" y="469.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">the user, then</text><text x="1175" y="485.1" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">closes it</text>
+<rect x="1223.0" y="417.0" width="28" height="20" rx="10" fill="#C8501E"/><text x="1237" y="431.2" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">R2</text>
+<polyline points="511,415 511,337" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="527" y="409.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">No</text>
+<polyline points="581,300 603,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="677,250 677,222 511,222 511,263" fill="none" stroke="#C8501E" stroke-width="1.6" marker-end="url(#o)"/>
+<text x="594" y="214.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="middle">No: the owner picks the next team</text>
+<polyline points="751,300 769,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="760" y="289.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes</text>
+<polyline points="843,250 843,165" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="827" y="240.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">No</text>
+<polyline points="913,128 1009,128 1009,263" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="917,300 939,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="925" y="289.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes</text>
+<polyline points="1079,300 1175,300 1175,428" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="585,465 1105,465" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="843" y="457.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes: the first team fixes it</text>
+<text x="14" y="564.4" font-size="12.5" font-weight="normal" fill="#5B6470" text-anchor="start">Orange boxes are the changes. R1 to R4 match the requirements list. The owner is warned before the deadline (R5).</text>
+</svg>

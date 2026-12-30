@@ -6,6 +6,8 @@ import analysis
 
 INK, GREY, ORANGE = "#1F2A37", "#B9BEC6", "#C8501E"
 
+REPO = "https://github.com/pavan55vkumar-afk/Enterprise-Analytics-Portfolio"
+
 st.set_page_config(page_title="Why are support tickets late?", layout="centered")
 
 
@@ -37,6 +39,9 @@ routing = query("5_routing_test").iloc[0]
 total = int(handoffs["tickets"].sum())
 passed_on = int(handoffs.loc[handoffs["handoffs"] > 0, "tickets"].sum())
 late = round((handoffs["tickets"] * handoffs["late_pct"]).sum() / 100)
+waiting = query("6_waiting_for_user")
+waiting_fair = query("7_waiting_fair_comparison").iloc[0]
+facts = query("8_process_facts").iloc[0]
 gap = fair["late_pct_passed_on"] - fair["late_pct_kept"]
 busiest = teams.iloc[0]
 
@@ -71,7 +76,18 @@ st.markdown("This team takes about half of all new tickets. When it passes one o
             "So this looks like a sorting problem at the start, not people getting stuck.")
 show_sql("4_where_it_starts")
 
-st.header("4. The obvious fix doesn't work")
+st.header("4. Waiting for the user goes with lateness too")
+st.markdown(f"**{facts['waited_for_user_pct']:.0f}% of tickets** stopped because the team needed more from the user, "
+            f"and half of those waits lasted about {facts['usual_hours_waiting'] / 24:.0f} days or more. Tickets with both problems did worst.")
+both = waiting[["late_pct"]].copy()
+both["group"] = ["Neither", "Waited for user", "Passed on", "Both"]
+bars(both, "group", "late_pct", "Share of tickets that were late",
+     alt.condition(alt.datum.group == "Neither", alt.value(GREY), alt.value(ORANGE)), height=230)
+st.markdown(f"Among similar tickets, {waiting_fair['late_pct_waited']:.0f}% were late if they waited for the user "
+            f"and {waiting_fair['late_pct_did_not_wait']:.0f}% if they didn't.")
+show_sql("6_waiting_for_user")
+
+st.header("5. The obvious fix doesn't work")
 st.markdown("My first idea was to send each type of ticket straight to the team that usually ends up with it. "
             "I worked out the rules from March and April, then tried them on May.")
 a, b = st.columns(2)
@@ -81,12 +97,16 @@ st.markdown(f"The rules also moved {routing['moved_by_rule'] - routing['moved_co
             "The ticket type alone doesn't say enough about where the ticket should go.")
 show_sql("5_routing_test")
 
-st.header("5. What I'd do instead")
+st.header("6. What I'd do instead")
 st.markdown("""
-1. **Ask one or two better questions** when a ticket is logged, so the first team knows where it belongs.
+1. **Ask three clear questions** when a ticket is logged, so the first team knows where it belongs.
 2. **Give each ticket one owner** who stays responsible for the deadline, even when another team is helping.
-3. **Try it with one team for four weeks** and compare the late tickets before and after.
+3. **Chase missing details quickly:** one full request to the user, a reminder the next working day, then a call.
+4. **Try it with one team for four weeks** and compare the late tickets before and after.
 """)
+st.image(str(analysis.ROOT / "docs" / "process-proposed.svg"), caption="The proposed workflow. Orange boxes are the changes.")
+st.markdown(f"**[Read the full proposal]({REPO}/blob/main/docs/business-analysis.md)** for the process map, business requirements, "
+            "options compared and expected benefits.")
 share = st.slider("If this stopped some tickets being passed on:", 5, 50, 25, 5, format="%d%%")
 saved = passed_on * share / 100 * gap / 100
 st.markdown(f"#### About {round(saved, -1):,.0f} fewer late tickets, or {saved / late:.0%} of the total")
@@ -95,4 +115,5 @@ st.caption("A rough upper estimate. It assumes passing a ticket on is what makes
 st.divider()
 st.caption("Data: Amaral, Fantinato and Peres (2018), [Incident management process enriched event log](https://doi.org/10.24432/C57S4H), "
            "UCI Machine Learning Repository, CC BY 4.0. Names of teams and people were removed by the authors. "
-           "[Code and notes on GitHub](https://github.com/pavan55vkumar-afk/Enterprise-Analytics-Portfolio)")
+           f"[Code and notes on GitHub]({REPO}). The tickets are real. The new workflow is a proposal and hasn't been put into practice. "
+           "Built with help from an AI assistant.")

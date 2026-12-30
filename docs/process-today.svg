@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1106 580" width="1106" height="580" font-family="Helvetica, Arial, sans-serif" role="img"><title>Process map of how a support ticket moves today</title><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1F2A37"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#C8501E"/></marker>
+</defs><rect width="1106" height="580" fill="#fff"/><text x="14" y="39.0" font-size="20" font-weight="bold" fill="#1F2A37" text-anchor="start">How a ticket moves today</text>
+<rect x="14" y="60" width="1078" height="130" fill="#F7F5F1" stroke="#B9BEC6"/>
+<text x="52" y="129.6" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">User</text>
+<rect x="14" y="190" width="1078" height="200" fill="#fff" stroke="#B9BEC6"/>
+<text x="52" y="286.8" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">Specialist</text><text x="52" y="302.4" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">team</text>
+<rect x="14" y="390" width="1078" height="150" fill="#F7F5F1" stroke="#B9BEC6"/>
+<text x="52" y="461.8" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">First</text><text x="52" y="477.4" font-size="13" font-weight="bold" fill="#1F2A37" text-anchor="middle">team</text>
+<rect x="109.0" y="91.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="179" y="124.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Reports a</text><text x="179" y="140.3" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">problem</text>
+<polyline points="179,165 179,428" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="109.0" y="428.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="179" y="469.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Logs the ticket</text>
+<polyline points="249,465 271,465" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M345.0 415L419.0 465L345.0 515L271.0 465Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="345" y="461.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Can we</text><text x="345" y="476.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">fix it?</text>
+<rect x="275.0" y="263.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="345" y="304.6" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Gets the ticket</text>
+<path d="M511.0 250L585.0 300L511.0 350L437.0 300Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="511" y="296.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Right team</text><text x="511" y="311.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">or person?</text>
+<path d="M677.0 250L751.0 300L677.0 350L603.0 300Z" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="677" y="296.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">Enough</text><text x="677" y="311.9" font-size="12.5" font-weight="normal" fill="#1F2A37" text-anchor="middle">details?</text>
+<rect x="607.0" y="91.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="677" y="124.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Is asked for more,</text><text x="677" y="140.3" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">ticket waits</text>
+<rect x="773.0" y="263.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="843" y="296.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Fixes the</text><text x="843" y="312.4" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">problem</text>
+<rect x="939.0" y="428.0" width="140" height="74" rx="6" fill="#fff" stroke="#1F2A37" stroke-width="1.6"/>
+<text x="1009" y="461.8" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">Marked as fixed,</text><text x="1009" y="477.4" font-size="13" font-weight="normal" fill="#1F2A37" text-anchor="middle">then closed</text>
+<polyline points="345,415 345,337" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="361" y="409.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">No</text>
+<polyline points="415,300 437,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="511,250 511,222 345,222 345,263" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="428" y="214.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">No: passed on again</text>
+<polyline points="585,300 603,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="594" y="289.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes</text>
+<polyline points="677,250 677,165" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="661" y="240.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">No</text>
+<polyline points="747,128 843,128 843,263" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="751,300 773,300" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="759" y="289.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes</text>
+<polyline points="913,300 1009,300 1009,428" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="419,465 939,465" fill="none" stroke="#1F2A37" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="677" y="457.4" font-size="12.5" font-weight="bold" fill="#1F2A37" text-anchor="middle">Yes: the first team fixes it</text>
+<text x="179" y="525.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="middle">22% log no symptom</text>
+<text x="355" y="362.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="start">46% are passed on</text>
+<text x="545" y="354.9" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="start">21% are passed</text><text x="545" y="369.9" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="start">on twice or more</text>
+<text x="597" y="117.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="end">22% wait here,</text><text x="597" y="132.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="end">half for about</text><text x="597" y="147.4" font-size="12.5" font-weight="bold" fill="#C8501E" text-anchor="end">4 days or more</text>
+<text x="14" y="564.4" font-size="12.5" font-weight="normal" fill="#5B6470" text-anchor="start">Drawn from the ticket log, so it is simplified. Orange notes are measured from the data.</text>
+</svg>
