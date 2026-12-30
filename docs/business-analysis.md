@@ -19,7 +19,7 @@ Three weak points:
 
 1. Details are missing from the start. 22% of tickets are logged with no symptom.
 2. The log doesn't record why a ticket was passed on, so the next team may have to start again.
-3. Nothing in the log shows one person following the ticket from start to finish.
+3. The log names who is working on a ticket, but has no field for who is responsible for the deadline.
 
 ## What the business needs
 
