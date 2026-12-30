@@ -2,7 +2,7 @@
 
 I used to work in customer support, so I wanted to know what really makes tickets late. I looked at 24,918 real IT support tickets to find out.
 
-**[See the results](https://enterprise-analytics-portfolio-nsbdpzsq8qyra3tqxs7swa.streamlit.app/)** (the page may take a minute to wake up)
+**[See the results](https://enterprise-analytics-portfolio-nsbdpzsq8qyra3tqxs7swa.streamlit.app/)** (if it's asleep, press the blue button and give it a minute)
 
 ![Tickets never passed on are late 22% of the time. Tickets passed on five or more times are late 86% of the time.](docs/chart.png)
 
